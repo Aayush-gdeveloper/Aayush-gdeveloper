@@ -29,12 +29,12 @@ class Aayush:
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/Aayush-gdeveloper/ArborVision-Tree-Monitoring"><img src="assets/card-arbor.svg" alt="ArborVision"/></a></td>
-    <td width="50%"><a href="https://github.com/Aayush-gdeveloper/support-ticketing-crm"><img src="assets/card-crm.svg" alt="Support Ticketing CRM"/></a></td>
+    <td width="50%"><a href="https://github.com/Aayush-gdeveloper/ArborVision-Tree-Monitoring"><img src="assets/card-arbor.svg" alt="ArborVision" width="440" height="190"/></a></td>
+    <td width="50%"><a href="https://github.com/Aayush-gdeveloper/support-ticketing-crm"><img src="assets/card-crm.svg" alt="Support Ticketing CRM" width="440" height="190"/></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/Aayush-gdeveloper/EduLite-AI"><img src="assets/card-edulite.svg" alt="EduLite-AI"/></a></td>
-    <td width="50%"><a href="https://github.com/Aayush-gdeveloper/gamehub-web"><img src="assets/card-gamehub.svg" alt="GameHub"/></a></td>
+    <td width="50%"><a href="https://github.com/Aayush-gdeveloper/EduLite-AI"><img src="assets/card-edulite.svg" alt="EduLite-AI" width="440" height="190"/></a></td>
+    <td width="50%"><a href="https://github.com/Aayush-gdeveloper/gamehub-web"><img src="assets/card-gamehub.svg" alt="GameHub" width="440" height="190"/></a></td>
   </tr>
 </table>
 
@@ -63,10 +63,6 @@ class Aayush:
 
 ### 📊 GitHub stats
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=aayush-gdeveloper&amp;theme=neon&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196102264%3Fu%3Dbbcc60d15849ebfd38d1d2c0b80f9d0bc19f6c0d%26v%3D4" alt="Live GitHub stats"/>
-</p>
-
-<p align="center"><sub>GitHub’s native contribution graph below this README provides the authoritative activity history.</sub></p>
+<p align="center"><sub>GitHub’s native contribution graph below this profile is the live activity source.</sub></p>
 
 <img src="assets/footer.svg" width="100%" alt=""/>
