@@ -12,16 +12,9 @@
 
 ### 👨‍💻 About me
 
-```python
-class Aayush:
-    role     = "BSc Computer Science student"
-    focus    = ["Data Analytics", "AI / ML", "computer vision"]
-    tools    = ["Python", "SQL", "Power BI", "Tableau", "Excel"]
-    now      = "building practical tools with data, automation, and AI"
+I’m a **BSc Computer Science student focused on Data Analytics, AI, and Machine Learning**. I enjoy finding the story in data and turning it into useful things—clear dashboards, practical automation, offline AI tools, and computer-vision projects.
 
-    def say_hi(self):
-        return "Let's build something awesome together 🚀"
-```
+I work across analysis and application building with **Python, SQL, Power BI, Tableau, Excel, JavaScript, Firebase, and n8n**. I’m currently exploring how applied AI and thoughtful software can make everyday work simpler.
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -35,6 +28,10 @@ class Aayush:
   <tr>
     <td width="50%"><a href="https://github.com/Aayush-gdeveloper/EduLite-AI"><img src="assets/card-edulite.svg" alt="EduLite-AI" width="440" height="190"/></a></td>
     <td width="50%"><a href="https://github.com/Aayush-gdeveloper/gamehub-web"><img src="assets/card-gamehub.svg" alt="GameHub" width="440" height="190"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Aayush-gdeveloper/otaku-project"><img src="assets/card-iphone.svg" alt="iPhone data analysis" width="440" height="190"/></a></td>
+    <td width="50%"><a href="https://github.com/Aayush-gdeveloper/aayushborkar"><img src="assets/card-profile-lab.svg" alt="Earlier profile design" width="440" height="190"/></a></td>
   </tr>
 </table>
 
