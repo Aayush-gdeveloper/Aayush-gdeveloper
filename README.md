@@ -47,6 +47,8 @@ class Aayush:
 <p align="center">
   <img src="https://img.shields.io/badge/Python-071109?style=for-the-badge&logo=python&logoColor=39FF76"/>
   <img src="https://img.shields.io/badge/JavaScript-071109?style=for-the-badge&logo=javascript&logoColor=B9FF5A"/>
+  <img src="https://img.shields.io/badge/SQL-071109?style=for-the-badge&logo=postgresql&logoColor=39FF76" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Excel-071109?style=for-the-badge&logo=microsoftexcel&logoColor=39FF76" alt="Excel"/>
   <img src="https://img.shields.io/badge/React-071109?style=for-the-badge&logo=react&logoColor=7DD3FC"/>
   <img src="https://img.shields.io/badge/FastAPI-071109?style=for-the-badge&logo=fastapi&logoColor=39FF76"/>
   <img src="https://img.shields.io/badge/Tailwind-071109?style=for-the-badge&logo=tailwindcss&logoColor=7DD3FC"/>
