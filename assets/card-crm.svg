@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="440">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1c10"/><stop offset="1" stop-color="#071109"/></linearGradient>
 <linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#39FF76"/><stop offset="1" stop-color="#7DD3FC"/></linearGradient>
 <clipPath id="cl"><rect width="440" height="190" rx="18"/></clipPath></defs>
