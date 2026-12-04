@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="100%">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1c10"/><stop offset="1" stop-color="#071109"/></linearGradient>
+<linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#39FF76"/><stop offset="1" stop-color="#7DD3FC"/></linearGradient>
+<clipPath id="cl"><rect width="440" height="190" rx="18"/></clipPath></defs>
+<style>
+.t{font-family:'SF Mono','Fira Code',Consolas,'Courier New',monospace;font-size:19px;font-weight:700;fill:#fff}.d{font-family:'SF Mono','Fira Code',Consolas,monospace;font-size:13px;fill:#a9c9b4}.c{font-family:'SF Mono','Fira Code',Consolas,monospace;font-size:11px;fill:#39FF76}
+.f{animation:fl 3s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-5px)}}
+.sh{animation:sw 4s ease-in-out infinite}@keyframes sw{from{transform:translateX(-200px) skewX(-20deg)}60%,to{transform:translateX(640px) skewX(-20deg)}}</style>
+<rect width="440" height="190" rx="18" fill="url(#bg)"/>
+<g clip-path="url(#cl)"><rect class="sh" x="0" y="0" width="60" height="190" fill="#39FF76" opacity=".08"/>
+<circle cx="400" cy="20" r="90" fill="#39FF76" opacity=".06"><animate attributeName="r" values="80;110;80" dur="5s" repeatCount="indefinite"/></circle></g>
+<g class="f"><text x="372" y="62" font-size="38">🌳</text></g>
+<text x="28" y="56" class="t">ArborVision</text>
+<circle cx="32" cy="76" r="3.5" fill="#39FF76"><animate attributeName="opacity" values="1;.2;1" dur="1.5s" repeatCount="indefinite"/></circle>
+<text x="44" y="80" style="font-family:'SF Mono','Fira Code',Consolas,monospace;font-size:11px;fill:#39FF76">ACTIVE</text>
+<g transform="translate(0,-4)"><text x="28" y="98" class="d">Tree monitoring dashboard with live YOLO +</text><text x="28" y="118" class="d">ByteTrack video analysis.</text></g><rect x="28" y="138" width="78" height="24" rx="12" fill="#39FF76" fill-opacity=".1" stroke="#39FF76" stroke-opacity=".4"/><text x="67.0" y="154" text-anchor="middle" class="c">FastAPI</text><rect x="114" y="138" width="70" height="24" rx="12" fill="#39FF76" fill-opacity=".1" stroke="#39FF76" stroke-opacity=".4"/><text x="149.0" y="154" text-anchor="middle" class="c">SQLite</text><rect x="192" y="138" width="54" height="24" rx="12" fill="#39FF76" fill-opacity=".1" stroke="#39FF76" stroke-opacity=".4"/><text x="219.0" y="154" text-anchor="middle" class="c">YOLO</text>
+<rect x="2" y="2" width="436" height="186" rx="17" fill="none" stroke="url(#bd)" stroke-width="2" stroke-dasharray="120 300"><animate attributeName="stroke-dashoffset" from="0" to="-840" dur="5s" repeatCount="indefinite"/></rect>
+<rect x="1" y="1" width="438" height="188" rx="18" fill="none" stroke="#39FF76" stroke-opacity=".2"/>
+</svg>
