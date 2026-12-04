@@ -64,16 +64,9 @@ class Aayush:
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aayush-gdeveloper&show_icons=true&hide_border=true&bg_color=071109&title_color=39FF76&icon_color=B9FF5A&text_color=d7ffe3&ring_color=39FF76&border_radius=16" height="170" alt="stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aayush-gdeveloper&layout=compact&hide_border=true&bg_color=071109&title_color=39FF76&text_color=d7ffe3&border_radius=16" height="170" alt="top languages"/>
+  <img src="https://www.gitskins.com/api/section/stats?username=aayush-gdeveloper&amp;theme=neon&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196102264%3Fu%3Dbbcc60d15849ebfd38d1d2c0b80f9d0bc19f6c0d%26v%3D4" alt="Live GitHub stats"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aayush-gdeveloper&hide_border=true&background=071109&ring=39FF76&fire=B9FF5A&currStreakLabel=7DD3FC&sideLabels=d7ffe3&currStreakNum=39FF76&sideNums=39FF76&dates=a9c9b4&border_radius=16" alt="streak"/>
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=aayush-gdeveloper&theme=neon" alt="contribution activity"/>
-</p>
+<p align="center"><sub>GitHub’s native contribution graph below this README provides the authoritative activity history.</sub></p>
 
 <img src="assets/footer.svg" width="100%" alt=""/>
