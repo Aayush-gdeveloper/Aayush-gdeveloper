@@ -117,15 +117,17 @@ Three public projects, each solving a different kind of problem. Star and update
 <div align="center">
 
 <a href="https://github.com/Aayush-gdeveloper">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Aayush-gdeveloper&show_icons=true&hide_title=true&hide_border=true&bg_color=071109&title_color=39ff76&text_color=ccebd2&icon_color=b9ff5a&ring_color=39ff76" alt="Live GitHub statistics" />
+  <img src="https://img.shields.io/github/followers/Aayush-gdeveloper?style=for-the-badge&label=followers&color=00c853&logo=github" alt="Live GitHub follower count" />
 </a>
+<img src="https://img.shields.io/github/commit-activity/y/Aayush-gdeveloper/Aayush-gdeveloper?style=for-the-badge&label=profile%20repo%20commits&color=00c853&logo=github" alt="Yearly activity in the profile repository" />
+
+<br/>
+
 <a href="https://github.com/Aayush-gdeveloper">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aayush-gdeveloper&layout=compact&hide_border=true&bg_color=071109&title_color=39ff76&text_color=ccebd2" alt="Languages detected across public repositories" />
+  <img src="https://img.shields.io/badge/CONTRIBUTION%20CALENDAR-OPEN%20ON%20GITHUB-071109?style=for-the-badge&logo=github&logoColor=39ff76" alt="Open the native GitHub contribution calendar" />
 </a>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aayush-gdeveloper&bg_color=071109&color=ccebd2&line=39ff76&point=b9ff5a&area=true&hide_border=true" alt="Live GitHub contribution activity trail" />
-
-<sub>Activity images are generated from the public GitHub profile and may take a moment to refresh.</sub>
+<sub>GitHub's own contribution calendar is right below this README on my profile. Project star and update counts above are live.</sub>
 
 </div>
 
