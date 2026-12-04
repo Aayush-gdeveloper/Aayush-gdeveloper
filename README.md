@@ -13,7 +13,7 @@
 ### 👨‍💻 About me
 
 <p align="center">
-  <img src="assets/about-card.svg" alt="About Aayush: a Computer Science student focused on Data Analytics, AI, and Machine Learning" width="100%"/>
+  <img src="assets/about-description.svg" alt="About Aayush: a Computer Science student focused on Data Analytics, AI, and Machine Learning" width="100%"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
