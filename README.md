@@ -12,17 +12,9 @@
 
 ### 👨‍💻 About me
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <p>I’m a <strong>BSc Computer Science student focused on Data Analytics, AI, and Machine Learning</strong>. I enjoy finding the story in data and turning it into useful things—clear dashboards, practical automation, offline AI tools, and computer-vision projects.</p>
-      <p>I work across analysis and application building with <strong>Python, SQL, Power BI, Tableau, Excel, JavaScript, Firebase, and n8n</strong>. I’m currently exploring how applied AI and thoughtful software can make everyday work simpler.</p>
-    </td>
-    <td width="42%" valign="middle" align="center">
-      <img src="assets/about-card.svg" alt="Current focus: data analytics, AI and machine learning" width="360" height="155"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/about-card.svg" alt="About Aayush: a Computer Science student focused on Data Analytics, AI, and Machine Learning" width="100%"/>
+</p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
