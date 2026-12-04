@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="270" viewBox="0 0 840 270">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102719"/><stop offset="1" stop-color="#071109"/></linearGradient><linearGradient id="edge"><stop stop-color="#39FF76"/><stop offset="1" stop-color="#7DD3FC"/></linearGradient><radialGradient id="glow"><stop stop-color="#39FF76" stop-opacity=".2"/><stop offset="1" stop-color="#39FF76" stop-opacity="0"/></radialGradient></defs>
+<rect x="2" y="2" width="836" height="266" rx="22" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<circle cx="790" cy="10" r="165" fill="url(#glow)"/>
+<text x="34" y="36" fill="#39FF76" font-family="monospace" font-size="12" letter-spacing="2">ABOUT / AAYUSH BORKAR</text>
+<text x="34" y="70" fill="#effff4" font-family="monospace" font-size="22" font-weight="700">Data × Intelligence</text>
+<text x="34" y="92" fill="#a9c9b4" font-family="monospace" font-size="12">Computer Science · Analytics · Applied AI</text>
+<line x1="34" y1="108" x2="806" y2="108" stroke="#39FF76" stroke-opacity=".35"/>
+<circle cx="34" cy="108" r="4" fill="#39FF76"><animate attributeName="cx" values="34;806;34" dur="9s" repeatCount="indefinite"/></circle>
+<text x="34" y="139" fill="#d7ffe3" font-family="monospace" font-size="15">
+<tspan x="34" dy="0">I’m a BSc Computer Science student focused on Data Analytics, AI, and Machine Learning.</tspan>
+<tspan x="34" dy="23">I enjoy finding the story in data and turning it into useful things—clear dashboards,</tspan>
+<tspan x="34" dy="23">practical automation, offline AI tools, and computer-vision projects.</tspan>
+<tspan x="34" dy="23">I work across analysis and application building with Python, SQL, Power BI, Tableau,</tspan>
+<tspan x="34" dy="23">Excel, JavaScript, Firebase, and n8n. I’m currently exploring how applied AI and thoughtful</tspan>
+<tspan x="34" dy="23">software can make everyday work simpler.</tspan>
+</text>
+<circle cx="790" cy="239" r="3" fill="#7DD3FC"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle>
+</svg>
