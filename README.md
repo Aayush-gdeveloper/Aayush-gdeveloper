@@ -2,7 +2,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aayush-gdeveloper"><img src="https://www.gitskins.com/api/section/hero?username=aayush-gdeveloper&amp;theme=neon&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196102264%3Fu%3Dbbcc60d15849ebfd38d1d2c0b80f9d0bc19f6c0d%26v%3D4" alt="Aayush-gdeveloper hero visual" /></a>
 </p>
 
-<p align="center"><b>Aayush S Borkar</b> · Frontend or full-stack engineer<br/><sub>Game developer, computer science</sub></p>
+<p align="center"><b>Aayush S Borkar</b> · Frontend or full-stack engineer<br/><sub>Developer, computer science</sub></p>
 
 <p align="center"><a href="https://github.com/aayush-gdeveloper">GitHub</a> · <a href="https://www.linkedin.com/in/aayush-borkar-6a461a320">LinkedIn</a></p>
 
